@@ -1,0 +1,6 @@
+Put the "Lerinthega" (this folder) into your executors workspace
+After doing that, unzip it, then run (IN YOUR EXECUTOR): loadfile('Lerinthega/MainLerinthega.lua')()
+
+If your executor just so happens to not support "loadfile", you can do: loadstring(readfile('Lerinthega/MainLerinthega.lua'))()
+
+If none up there works ^^^? get a better exploit ; 3
